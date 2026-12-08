@@ -6,8 +6,8 @@ import streamlit as st
 
 from train import CATEGORIES, COUNTRIES, TYPES, explain, features, train
 
-st.set_page_config(page_title="SentinelGuard", page_icon="🛡️")
-st.title("🛡️ SentinelGuard")
+st.set_page_config(page_title="Fraud Detection", page_icon="🛡️")
+st.title("🛡️ FraudDetection")
 st.caption("Fraud risk scoring demo, trained on synthetic data")
 
 
