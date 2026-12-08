@@ -1,4 +1,4 @@
-# SentinelGuard
+# Fraud Detection
 
 A banking fraud detection demo that scores transactions and explains each decision.
 
