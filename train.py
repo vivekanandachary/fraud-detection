@@ -1,4 +1,4 @@
-"""SentinelGuard: train a fraud detection model on synthetic transactions.
+"""Fraud detection: train a fraud detection model on synthetic transactions.
 
 Run: python train.py
 """
