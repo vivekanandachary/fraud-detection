@@ -1,4 +1,4 @@
-"""SentinelGuard dashboard. Run: streamlit run app.py"""
+"""Fraud detection dashboard. Run: streamlit run app.py"""
 import datetime as dt
 
 import pandas as pd
